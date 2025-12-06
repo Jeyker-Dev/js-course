@@ -44,3 +44,15 @@ for (let m = 0; m < 10; m++) {
 array.forEach((element, index) => {
     console.log(`forEach element at index ${index}:`, element);
 });
+
+// Map
+const mappedArray = array.map((element) => {
+    return element.toUpperCase();
+});
+console.log("Mapped Array:", mappedArray);
+
+// Filter
+const filteredArray = array.filter((element) => {
+    return element !== 'c';
+});
+console.log("Filtered Array:", filteredArray);
